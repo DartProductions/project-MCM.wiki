@@ -8,7 +8,7 @@ This wiki contains information about the game for both players and contributors.
 ## Contributing to McLeod Massacre
 - [Development goals](wiki/Development-goals)
 - <contribution guidelines>
-- <creating forks>
+- [Forking the project](wiki/Forking-the-project)
 - <creating pull requests>
 
 ### Contributing assets
