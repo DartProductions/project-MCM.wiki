@@ -3,7 +3,7 @@ This wiki contains information about the game for both players and contributors.
 
 ## Playing McLeod Massacre
 - <player guide>
-- <forums>
+- [Forums](https://github.com/DartProductions/project-MCM/wiki/Forums)
 
 ## Contributing to McLeod Massacre
 - <to-do list>
