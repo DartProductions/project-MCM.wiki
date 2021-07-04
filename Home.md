@@ -9,7 +9,7 @@ This wiki contains information about the game for both players and contributors.
 - [Development goals](wiki/Development-goals)
 - <contribution guidelines>
 - [Forking the project](wiki/Forking-the-project)
-- <creating pull requests>
+- [Creating pull requests](wiki/Creating-pull-requests)
 
 ### Contributing assets
 - <asset quality checks>
