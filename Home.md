@@ -6,8 +6,7 @@ This wiki contains information about the game for both players and contributors.
 - [Forums](wiki/Forums)
 
 ## Contributing to McLeod Massacre
-- <to-do list>
-- <development goals>
+- [Development goals](wiki/Development-goals)
 - <contribution guidelines>
 - <creating forks>
 - <creating pull requests>
